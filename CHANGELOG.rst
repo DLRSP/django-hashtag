@@ -3,6 +3,12 @@ django-hashtag changelog
 
 .. towncrier release notes start
 
+hashtag 0.4.9 (2026-11-29)
+==========================
+
+No significant changes.
+
+
 hashtag 0.4.8 (2026-10-23)
 ==========================
 
